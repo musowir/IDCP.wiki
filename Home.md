@@ -4,7 +4,7 @@ Welcome to the IDCP wiki!
 
 1. Download and install `vs code` (https://code.visualstudio.com/download)
 
-2. install 'git' (https://www.geeksforgeeks.org/introduction-and-installation-of-git/)
+2. install `git` (https://www.geeksforgeeks.org/introduction-and-installation-of-git/)
 
 3. create a folder and open `vs code` in that folder
 
