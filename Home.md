@@ -24,11 +24,14 @@ Welcome to the IDCP wiki!
 
 7. `git clone https://github.com/musowir/IDCP.git`
    project downloaded to local machine
+![](https://drive.google.com/file/d/1UDvlvVzCYpm2dCFWMSVrgwTm1gTZHRBU/view?usp=share_link)
 
 8. `IDCP\IDCP\Scripts\activate`
 
 8. `cd IDCP`
 
 9. `python manage.py runserver`
+![](https://drive.google.com/file/d/1XN60xaA0qtlIJYnnBzNLTK_g5Nw4WRmJ/view?usp=share_link)
+
 
 All done! server running!
