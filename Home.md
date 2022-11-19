@@ -20,4 +20,4 @@ Welcome to the IDCP wiki!
    project downloaded to local machine
 8. `IDCP\IDCP\Scripts\activate`
 8. `cd IDCP`
-9. 'python manage.py runserver'
+9. `python manage.py runserver`
